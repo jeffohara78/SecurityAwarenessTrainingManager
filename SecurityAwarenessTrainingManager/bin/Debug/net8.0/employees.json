@@ -1,0 +1,14 @@
+[
+  {
+    "EmployeeId": 1001,
+    "FullName": "Shanna O\u0027Hara",
+    "Department": "Operations",
+    "Email": "shannao@softhard.com"
+  },
+  {
+    "EmployeeId": 1002,
+    "FullName": "John Miller",
+    "Department": "EVS",
+    "Email": "MJohn@gmail.com"
+  }
+]

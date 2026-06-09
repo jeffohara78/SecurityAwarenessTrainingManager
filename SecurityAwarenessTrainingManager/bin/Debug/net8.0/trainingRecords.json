@@ -1,0 +1,27 @@
+[
+  {
+    "RecordId": 5001,
+    "EmployeeId": 1001,
+    "CourseId": 2001,
+    "Status": "Completed",
+    "DateAssigned": "2026-06-09T14:35:52.589042-07:00",
+    "DueDate": "2026-06-15T00:00:00",
+    "DateCompleted": "2026-06-09T14:45:05.1317271-07:00",
+    "Notes": [
+      {
+        "NoteText": "Shanna always has an excuse, and will most likely miss this meeting/follow-up.",
+        "DateAdded": "2026-06-09T14:36:53.7889589-07:00"
+      }
+    ]
+  },
+  {
+    "RecordId": 5002,
+    "EmployeeId": 1002,
+    "CourseId": 2002,
+    "Status": "Assigned",
+    "DateAssigned": "2026-06-09T14:44:18.4694184-07:00",
+    "DueDate": "2026-11-06T00:00:00",
+    "DateCompleted": null,
+    "Notes": []
+  }
+]

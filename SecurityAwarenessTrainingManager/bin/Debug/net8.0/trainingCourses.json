@@ -1,0 +1,14 @@
+[
+  {
+    "CourseId": 2001,
+    "CourseName": "Remote WorK Security Training",
+    "Category": "Remote Work Security",
+    "RequiredFrequency": "Annually"
+  },
+  {
+    "CourseId": 2002,
+    "CourseName": "Password Security Training",
+    "Category": "Password Security",
+    "RequiredFrequency": "Annually"
+  }
+]

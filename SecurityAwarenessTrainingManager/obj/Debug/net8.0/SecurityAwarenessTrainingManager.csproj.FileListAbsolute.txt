@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\bin\Debug\net8.0\SecurityAwarenessTrainingManager.exe
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\bin\Debug\net8.0\SecurityAwarenessTrainingManager.deps.json
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\bin\Debug\net8.0\SecurityAwarenessTrainingManager.runtimeconfig.json
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\bin\Debug\net8.0\SecurityAwarenessTrainingManager.dll
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\bin\Debug\net8.0\SecurityAwarenessTrainingManager.pdb
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.dll
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\refint\SecurityAwarenessTrainingManager.dll
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.pdb
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\SecurityAwarenessTrainingManager.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\SecurityAwarenessTrainingManager\SecurityAwarenessTrainingManager\obj\Debug\net8.0\ref\SecurityAwarenessTrainingManager.dll
